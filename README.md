@@ -4,7 +4,7 @@ A one-page site that turns one company's MCA filings (JSON) into a story a busin
 
 Built for the FileSure AI Builder Internship take-home. The sample company, *Tarangini Packaging Private Limited*, and all its figures are made up.
 
-**Live page:** _link added after deploy_
+**Live page:** https://darkrizer2705.github.io/filesure-company-story/
 
 ## What's on the page
 1. **Summary:** three sentences and four key numbers, including a "data check" tile that links to the problems list.
